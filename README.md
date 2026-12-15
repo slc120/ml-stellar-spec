@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://stel.asu.cas.cz/OCEANS/">
-    <img src="docs/images/oceans_logo.png" height="100" alt="OCEANS Logo">
+    <img src="docs/images/oceans-logo.jpg" height="100" alt="OCEANS Logo">
   </a>
   &nbsp;&nbsp;&nbsp;&nbsp;
   <img src="docs/images/EN_FundedbytheEU_RGB_POS.png" height="100" alt="Funded by the European Union">
